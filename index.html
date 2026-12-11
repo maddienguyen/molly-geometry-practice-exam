@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geometry Semester 1 Practice Exam (Form B)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <div class="brand">
+        <span>Geometry Semester 1 Practice Exam</span>
+        <span class="badge">Form B &bull; 50 Questions</span>
+      </div>
+      <div class="toolbar-actions">
+        <span class="progress-pill" id="progressPill">Answered: 0 / 50</span>
+        <button class="btn btn-primary" id="checkAnswersBtn" type="button">Check My Answers</button>
+        <button class="btn btn-secondary" id="jumpKeyBtn" type="button">Answer Key &darr;</button>
+        <a class="btn btn-secondary" href="./Geometry_Semester_1_Practice_Exam_Form_B.pdf" target="_blank" rel="noopener">Open PDF</a>
+        <button class="btn btn-secondary" id="resetExamBtn" type="button">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="exam-container">
+    <div class="paper">
+      <div class="score-summary" id="scoreSummary" aria-live="polite"></div>
+
+      <section class="exam-header">
+        <div class="meta-row">
+          <label class="meta-field">
+            <strong>Good luck to</strong>
+            <input type="text" id="metaName" class="wide" placeholder="Student Name" />
+          </label>
+          <label class="meta-field">
+            <strong>Block</strong>
+            <input type="text" id="metaBlock" class="narrow" />
+          </label>
+          <label class="meta-field">
+            <strong>Date</strong>
+            <input type="text" id="metaDate" class="narrow" />
+          </label>
+        </div>
+        <h1 class="exam-title">Geometry Semester 1 Final Exam Practice &ndash; Form B</h1>
+        <p class="exam-subtitle">
+          Complete all 11 Free Response problems and 39 Multiple Choice questions. Click directly on coordinate grids to plot points, triangles, or lines, then select <strong>Check My Answers</strong> or scroll to the <strong>Answer Key</strong> at the bottom.
+        </p>
+      </section>
+
+      <div class="section-banner">
+        <h2>Part I: Free Response (Questions 1&ndash;11)</h2>
+        <p>Show your work clearly, fill in the blanks, complete each proof, and plot graphs directly on the coordinate planes.</p>
+      </div>
+      <div id="freeResponseContainer"></div>
+
+      <div class="section-banner">
+        <h2>Part II: Multiple Choice (Questions 1&ndash;39)</h2>
+        <p>Select the most appropriate answer(s) to each question. Each question is worth 1 point.</p>
+      </div>
+      <div id="multipleChoiceContainer"></div>
+
+      <section class="answer-key-section" id="answerKeySection">
+        <div class="ak-header">
+          <div>
+            <h2>Answer Key &amp; Worked Solutions (Form B)</h2>
+            <p class="exam-subtitle">100% verified answers and step-by-step explanations for all 50 problems.</p>
+          </div>
+          <button class="btn btn-light ak-toggle-btn" id="toggleKeyBtn" type="button">Hide Answer Key</button>
+        </div>
+        <div class="ak-body" id="answerKeyBody"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./exam-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
