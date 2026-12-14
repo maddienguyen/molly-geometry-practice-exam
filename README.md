@@ -4,8 +4,10 @@ An interactive practice exam website and printable 13-page PDF study guide cover
 
 ## Links
 
-- **Interactive Exam Website:** https://maddienguyen.github.io/molly-geometry-practice-exam/
-- **Printable PDF (with Answer Key):** [Geometry_Semester_1_Practice_Exam_Form_B.pdf](./Geometry_Semester_1_Practice_Exam_Form_B.pdf)
+- **Form B — Interactive Exam Website:** https://maddienguyen.github.io/molly-geometry-practice-exam/
+- **Form B — Printable PDF (with Answer Key):** [Geometry_Semester_1_Practice_Exam_Form_B.pdf](./Geometry_Semester_1_Practice_Exam_Form_B.pdf)
+- **Form C (with Challenge Questions) — Interactive Exam Website:** https://maddienguyen.github.io/molly-geometry-practice-exam/form-c/
+- **Form C (with Challenge Questions) — Printable PDF:** [form-c/Geometry_Semester_1_Practice_Exam_Form_C.pdf](./form-c/Geometry_Semester_1_Practice_Exam_Form_C.pdf)
 
 ## Features
 
